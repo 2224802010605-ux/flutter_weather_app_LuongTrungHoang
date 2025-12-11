@@ -1,0 +1,47 @@
+name: weather_app
+description: "A comprehensive weather application using Flutter."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Standard icons
+  cupertino_icons: ^1.0.8
+
+  # REQUIRED CORE DEPENDENCIES for the Weather App Assignment
+  http: 1.1.0                   # REQUIRED: RESTful API integration (cite: 86)
+  geolocator: 10.1.0            # REQUIRED: Location services and GPS access (cite: 87)
+  geocoding: ^3.0.0             # REQUIRED: Get city name from coordinates (cite: 88)
+  provider: 6.1.1               # REQUIRED: State management (loading, success, error) (cite: 89)
+  shared_preferences: ^2.2.2    # REQUIRED: Caching/Offline support, Settings, Favorites (cite: 90)
+  intl: 0.18.1                  # REQUIRED: Date/Time formatting (cite: 91)
+  cached_network_image: 3.3.0   # REQUIRED: Efficiently load and cache weather icons (cite: 92)
+  flutter_dotenv: 5.1.0         # REQUIRED: Manage API keys securely (.env file) (cite: 93)
+  connectivity_plus: ^5.0.2     # ADVANCED: Check network status for Offline Support logic (cite: 94)
+
+  # ADVANCED FEATURE: LOTTIE ANIMATIONS (Đã thêm)
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # REQUIRED FOR UNIT TESTING
+  mockito: 5.4.4                # REQUIRED: Mocking services (e.g., WeatherService, http.Client) (cite: 96)
+  build_runner: 2.4.7           # REQUIRED: Tool for generating mock files (cite: 97)
+
+flutter:
+  uses-material-design: true
+
+  # ASSETS CONFIGURATION (Đã thêm)
+  assets:
+    - .env
+    - assets/lottie/ # Đảm bảo bạn đã tạo thư mục assets/lottie/ và đặt file .json vào đó
